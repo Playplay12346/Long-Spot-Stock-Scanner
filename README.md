@@ -23,4 +23,4 @@ Summary:
 4. Strategy 4 - Earnings season sentiment/Catalyst drops on quality stocks
 I also like to use ATR to determine if the stock is worth trading and volume indicators which in my opinion is the most important one.
 
-DISCLAIMER: This is not meant to be any financial advise, and its just a hobby projected crafted with the help of Gemini and my own trading experience to make my life easier.
+DISCLAIMER: This is not meant to be any financial advice, and its just a hobby projected crafted with the help of Gemini and my own trading experience to make my life easier.
